@@ -12,11 +12,14 @@ Cohan et al. 2019 [1] showed that a certain format of BERT input results in an i
 An optional stretch goal for  this project could include extracting sentence-level labels from standard discourse parsing datasets [8,9], applying sequential sentence classification to these datasets, and analyzing success and errors there as well.
 
 [1] Cohan et al. 2019 [Pretrained Language Models for Sequential Sentence Classification](https://aclanthology.org/D19-1383/)
+
 [2] Brack et al. 2021 [Sequential Sentence Classification in Research Papers using Cross-Domain Multi-Task Learning](https://arxiv.org/abs/2102.06008)
+
 [3] Kennard et al. 2021. [A Dataset for Discourse Structure in Peer Review Discussions.](https://arxiv.org/abs/2110.08520)
-[4] Teufel and Kan 2009 Robust Argumentative Zoning for Sensemaking in Scholarly Documents
-[5] Mullenbach et al. 2021 CLIP: A Dataset for Extracting Action Items for Physicians from Hospital Discharge Notes
-[6] Grover et al. 2004 The HOLJ Corpus: Supporting Summarisation of Legal Texts
-[7] Gururangan et al. 2020. Don't Stop Pretraining: Adapt Language Models to Domains and Tasks 
-[8] Marcu 1997 The rhetorical parsing of natural language texts 
-[9] Prasad et al. 2008 The Penn Discourse TreeBank 2.0
+
+[4] Teufel and Kan 2009 [Robust Argumentative Zoning for Sensemaking in Scholarly Documents](https://www.semanticscholar.org/paper/Robust-Argumentative-Zoning-for-Sensemaking-in-Teufel-Kan/5957991ed4eb4fb097e9cde5e3a4c34840c6e36e)
+[5] Mullenbach et al. 2021 [CLIP: A Dataset for Extracting Action Items for Physicians from Hospital Discharge Notes](https://arxiv.org/abs/2106.02524) \[[Github](https://github.com/asappresearch/clip)\]
+[6] Grover et al. 2004 [The HOLJ Corpus: Supporting Summarisation of Legal Texts](https://aclanthology.org/W04-1907/)
+[7] Gururangan et al. 2020. [Don't Stop Pretraining: Adapt Language Models to Domains and Tasks](https://arxiv.org/abs/2004.10964) 
+[8] Marcu 1997 [The rhetorical parsing of natural language texts](https://aclanthology.org/P97-1013/)
+[9] Prasad et al. 2008 [The Penn Discourse TreeBank 2.0](https://aclanthology.org/L08-1093/)
