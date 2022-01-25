@@ -1,4 +1,4 @@
-# Sequential sentence classification for long documents
+<h2> Sequential sentence classification for long documents </h2>
 
 In this project, students will expand research on the problem of sequential sentence classification (SSC). In SSC, a document is viewed as a sequence of sentences, and the task involves determining a sequence of labels, one for each sentence. These labels may denote the (sub)topic of the sentences (aka topic  segmentation), a discourse structure element (argument, contrast, rebuttal, justification, …), or order of events, and more. Although SSC has been successfully applied to short texts such as scientific abstracts, application to longer documents resulted in lower quality classification. Examples of such documents include peer review reports [3], scientific papers [4], clinical notes [5], and/or legal documents [6].
 
