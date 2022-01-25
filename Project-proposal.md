@@ -18,8 +18,13 @@ An optional stretch goal for  this project could include extracting sentence-lev
 [3] Kennard et al. 2021. [A Dataset for Discourse Structure in Peer Review Discussions.](https://arxiv.org/abs/2110.08520)
 
 [4] Teufel and Kan 2009 [Robust Argumentative Zoning for Sensemaking in Scholarly Documents](https://www.semanticscholar.org/paper/Robust-Argumentative-Zoning-for-Sensemaking-in-Teufel-Kan/5957991ed4eb4fb097e9cde5e3a4c34840c6e36e)
+
 [5] Mullenbach et al. 2021 [CLIP: A Dataset for Extracting Action Items for Physicians from Hospital Discharge Notes](https://arxiv.org/abs/2106.02524) \[[Github](https://github.com/asappresearch/clip)\]
+
 [6] Grover et al. 2004 [The HOLJ Corpus: Supporting Summarisation of Legal Texts](https://aclanthology.org/W04-1907/)
+
 [7] Gururangan et al. 2020. [Don't Stop Pretraining: Adapt Language Models to Domains and Tasks](https://arxiv.org/abs/2004.10964) 
+
 [8] Marcu 1997 [The rhetorical parsing of natural language texts](https://aclanthology.org/P97-1013/)
+
 [9] Prasad et al. 2008 [The Penn Discourse TreeBank 2.0](https://aclanthology.org/L08-1093/)
