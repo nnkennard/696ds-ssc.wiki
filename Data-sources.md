@@ -1,0 +1,8 @@
+| Paper                  | Title                                                                                        | Data location |
+|------------------------|----------------------------------------------------------------------------------------------|---------------|
+| Cohan et al. 2019      | Pretrained Language Models for Sequential Sentence Classification                            | [github](https://github.com/allenai/sequential_sentence_classification/tree/master/data)        |
+| Brack et al. 2021      | Sequential Sentence Classification in Research Papers using Cross-Domain Multi-Task Learning |               |
+| Kennard et al. 2021    | A Dataset for Discourse Structure in Peer Review Discussions.                                | [github](https://github.com/nnkennard/DISAPERE/tree/main/DISAPERE)        |
+| Teufel and Kan 2009    | Robust Argumentative Zoning for Sensemaking in Scholarly Documents                           | [`data/az/`](https://github.com/nnkennard/696ds-ssc/tree/main/data/az)    |
+| Mullenbach et al. 2021 | CLIP: A Dataset for Extracting Action Items for Physicians from Hospital Discharge Notes     | [github](https://github.com/asappresearch/clip)        |
+| Grover et al. 2004     | The HOLJ Corpus: Supporting Summarisation of Legal Texts                                     | [`data/holj/`](https://github.com/nnkennard/696ds-ssc/tree/main/data/holj)  |
