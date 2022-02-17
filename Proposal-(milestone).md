@@ -1,5 +1,5 @@
 * [Report](https://www.overleaf.com/1721272636sjkrfrckwhjm)
-* Slides
+* [Slides](https://docs.google.com/presentation/d/17_soTo2_C6PiT7mVmNlO-qFa3uDFswpvbdhyH0c9GB4/edit#slide=id.g115a2f493a6_0_47)
 
 # Instructions
 Follow the same guidelines (presented below) for both the presentation and the report.
