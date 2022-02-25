@@ -28,11 +28,11 @@
 # Week 4 
 * Feb 24 - Mar 3
 * Goals 
- * No. of sentences
- * No. of labels
- * Short description for each label
- * For each dataset, give examples of sentences
- * Baseline classifier results
- * Split (existing/own)
- * Cross-validation or not (Fine with 1-full iteration)
- * If unified format is possible or not (by looking at the dataset)
+  * No. of sentences
+  * No. of labels
+  * Short description for each label
+  * For each dataset, give examples of sentences
+  * Baseline classifier results
+  * Split (existing/own)
+  * Cross-validation or not (Fine with 1-full iteration)
+  * If unified format is possible or not (by looking at the dataset)
